@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sadamwazir941-wq.github.io/sk-garments/sitemap.xml
